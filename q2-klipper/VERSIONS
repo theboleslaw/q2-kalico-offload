@@ -43,8 +43,8 @@ SPOOLMAN_VERSION=v0.27.0
 # HelixScreen (printer touchscreen UI). Installed on the printer, not the host;
 # the macros in config/klipper/helix_macros.cfg integrate with it.
 HELIXSCREEN_REPO=https://github.com/prestonbrown/helixscreen.git
-HELIXSCREEN_RELEASE=v1.1.1
-HELIXSCREEN_REF=334379da65d5eb60e446c4f77110ba98bdbe197d
+HELIXSCREEN_RELEASE=v1.1.2
+HELIXSCREEN_REF=c778a89c3eff36f8fa22e0961c88a4c73f2c096d
 
 # First-time Katapult install without an ST-Link (n3oney/qidi-q2-klipper deployers,
 # flashed through Qidi's own update scripts). Pinned on purpose: never auto-bumped.
